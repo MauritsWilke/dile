@@ -44,7 +44,7 @@ Item {
 
     Timer {
         id: collapseTimer
-        interval: 3000
+        interval: 2500
         repeat: false
         onTriggered: root.loadVariant("default")
     }

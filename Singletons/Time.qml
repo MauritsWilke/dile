@@ -5,15 +5,13 @@ import QtQuick
 
 Singleton {
     id: root
-    readonly property string time: {
-        Qt.formatDateTime(clock.date, "hh:mm");
-    }
-    readonly property string timeWithSeconds: {
-        Qt.formatTime(clock.date, "hh:mm:ss");
-    }
 
     SystemClock {
         id: clock
         precision: SystemClock.Seconds
+    }
+
+    function fmt(fmt) {
+        return Qt.formatDateTime(clock.date, fmt);
     }
 }
